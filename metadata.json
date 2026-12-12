@@ -1,0 +1,6 @@
+{
+  "name": "BazaarPK",
+  "description": "Pakistan's complete multi-vendor e-commerce marketplace combining customer shopping, Seller Central store management, Admin marketplace control, COD/JazzCash/Easypaisa checkout, and Gemini AI visual search & shopping assistant.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
